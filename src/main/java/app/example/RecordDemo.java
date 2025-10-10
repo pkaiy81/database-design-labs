@@ -8,7 +8,7 @@ import java.nio.file.Path;
 public class RecordDemo {
     public static void main(String[] args) {
         var dataDir = Path.of("./data");
-        int blockSize = 400;
+        int blockSize = 4096;
 
         FileMgr fm = new FileMgr(dataDir, blockSize);
 
